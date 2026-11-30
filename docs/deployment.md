@@ -41,3 +41,7 @@ Checked on the updated image: the task is enabled and not failing (`LastStartTim
 To have fresh news at a demo: open the workspace a few minutes before and run the task once from Manage > Scheduled tasks (or the call above), or keep the workspace warm (`POST /api/admin/instances/aviation-marketing-intelligence/keep-warm`, `{"AlwaysOnline":true}`, which costs a running container).
 
 Feed health on the same day: of 295 feeds, 222 `OK`, 54 `Unreachable` (publishers that refuse a datacentre address or a library user agent), 17 `Invalid feed`, 2 `Empty`. The dashboard's "feeds failing" tile (71) is these.
+
+## Packages and front end redeployed on 2026-11-30
+
+Packages: Curiosity.FrontEnd* 26.11.8740, Tesserae 2026.11.74271, Curiosity.Library 26.11.8636. Connector and FrontEnd (Release) build with 0 errors. The workspace runs the newest image; the Release front end was uploaded with `curiosity-cli upload-front-end` and checked in Chromium as the workspace admin (home, `#/desknotes`: 0 page errors, 0 console errors). No definitions import was needed. Not verified: `claude-ro` (no such account here), report generation (needs an LLM key). The workspace was stopped before and afterwards.
